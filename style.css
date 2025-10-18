@@ -1,0 +1,83 @@
+@font-face {
+  font-family: montserrat;
+  src: url(./assets/Montserrat-VariableFont_wght.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: montserrat;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 1.5fr repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-areas: "frame1 frame2 frame2 frame2" "frame1 frame3 frame4 frame5";
+  gap: 25px;
+  background-color: orchid;
+  overflow: hidden;
+  letter-spacing: -1px;
+}
+#main .fishes {
+  box-shadow: 2px 2px 7px rgb(0, 0, 0);
+  border-radius: 25px;
+  background-position: center;
+  background-size: cover;
+  transition: all 0.5s ease;
+  position: relative;
+  cursor: pointer;
+}
+#main .fishes .name {
+  height: 25%;
+  width: 100%;
+  padding: 0 10%;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: all 0.5s ease;
+  background: linear-gradient(transparent, black);
+  color: white;
+  border-bottom-right-radius: 25px;
+  border-bottom-left-radius: 25px;
+  position: absolute;
+  bottom: -200px;
+}
+#main .fishes:hover {
+  transform: scale(1.025);
+}
+#main .fishes:hover div {
+  opacity: 1;
+  bottom: 0px;
+}
+#main #frame1 {
+  grid-area: frame1;
+  background-image: url(./assets/whale.jpg);
+}
+#main #frame2 {
+  grid-area: frame2;
+  background-image: url(./assets/orca.jpg);
+}
+#main #frame3 {
+  grid-area: frame3;
+  background-image: url(./assets/dolphin.jpg);
+}
+#main #frame4 {
+  grid-area: frame4;
+  background-image: url(./assets/clownfish.jpg);
+}
+#main #frame5 {
+  grid-area: frame5;
+  background-image: url(./assets/seahorse.jpg);
+}
