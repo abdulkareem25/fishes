@@ -39,9 +39,8 @@ body {
   overflow: hidden;
 }
 #main .fishes .name {
-  height: 25%;
   width: 100%;
-  padding: 0 10%;
+  padding: 2rem;
   display: flex;
   justify-content: center;
   align-items: center;
